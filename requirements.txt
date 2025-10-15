@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+nltk
+seaborn
+fastapi
+pydantic
+nltk
+uvicorn
+selenium
+beautifulsoup4
+requests
+langdetect
+googletrans==4.0.0rc1
