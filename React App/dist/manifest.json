@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Fake News Detector",
+  "version": "0.0.1",
+  "description": "Check if a news text is fake or real using a local API.",
+  "action": {
+    "default_popup": "popup/index.html",
+    "default_title": "Fake News Detector"
+  },
+  "permissions": [],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*"
+  ],
+  "icons": {}
+}
+
+

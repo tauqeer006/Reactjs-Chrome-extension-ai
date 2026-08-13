@@ -22,10 +22,10 @@ def install_python_dependencies():
 def install_node_dependencies():
     """Install Node.js dependencies for React app"""
     print("Installing Node.js dependencies...")
-    react_app_path = os.path.join("React App")
+    react_app_path = os.path.join("client")
     
     if not os.path.exists(react_app_path):
-        print(f"❌ React App directory not found: {react_app_path}")
+        print(f"❌ client directory not found: {react_app_path}")
         return False
     
     try:
@@ -111,7 +111,7 @@ def main():
         print("🎉 All dependencies installed successfully!")
         print("\nNext steps:")
         print("1. Start the Python API: python main.py")
-        print("2. Build the React app: cd 'React App' && npm run build")
+        print("2. Build the React app: cd client && npm run build")
         print("3. Load the extension in your browser")
     else:
         print("⚠️  Some issues were encountered. Please resolve them before running the application.")

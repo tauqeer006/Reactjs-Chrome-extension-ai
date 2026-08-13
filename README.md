@@ -54,7 +54,7 @@ pip install -r requirements.txt
 
 #### Node.js Dependencies
 ```bash
-cd "React App"
+cd client
 npm install
 ```
 
@@ -82,7 +82,7 @@ nltk.download('wordnet')
 
 2. **Build the React Extension**:
    ```bash
-   cd "React App"
+   cd client
    npm run build
    ```
 
@@ -91,7 +91,7 @@ nltk.download('wordnet')
    - Go to Extensions (`chrome://extensions/`)
    - Enable "Developer mode"
    - Click "Load unpacked"
-   - Select the `dist` folder from React App
+   - Select the `dist` folder from client
 
 ### Using the Application
 
@@ -155,17 +155,17 @@ nltk.download('wordnet')
 
 ```
 news-detection-project/
-├── main.py                 # FastAPI backend
+├── main.py                 # FastAPI backend (consider moving to `server/`)
 ├── requirements.txt        # Python dependencies
 ├── setup.py               # Setup script
 ├── README.md              # This file
 ├── gradient_boosting_model.pkl  # Trained ML model
 ├── tfidf_vectorizer.pkl   # TF-IDF vectorizer
 ├── scaler.pkl             # Feature scaler
-├── News_dataset/          # Training data
+├── News_dataset/          # Training data (consider moving to `data/`)
 │   ├── Fake.csv
 │   └── True.csv
-└── React App/             # Frontend extension
+└── client/                 # Frontend extension (moved from `React App`)
     ├── src/
     │   └── popup/
     │       ├── App.tsx    # Main React component
